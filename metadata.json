@@ -1,0 +1,5 @@
+{
+  "name": "Prompt Maker",
+  "description": "A simple tool to transform your basic ideas into fully-formed, effective prompts for generative AI. Just enter a simple sentence and get a detailed prompt in return.",
+  "requestFramePermissions": []
+}
